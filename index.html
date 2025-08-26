@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FastAPI Demo</title>
+</head>
+<body>
+  <h1>Hello from Frontend!</h1>
+  <p>Click the button to call FastAPI backend:</p>
+  <button onclick="fetch('/api/hello').then(r => r.json()).then(d => alert(d.message))">Call Backend</button>
+</body>
+</html>
